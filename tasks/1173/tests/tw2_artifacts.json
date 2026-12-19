@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/etc/init.d/data-collector",
+  "/etc/init.d/health-reporter",
+  "/etc/init.d/log-processor",
+  "/etc/rc3.d/S50data-collector",
+  "/etc/rc3.d/S60log-processor",
+  "/etc/rc3.d/S70health-reporter"
+ ]
+}

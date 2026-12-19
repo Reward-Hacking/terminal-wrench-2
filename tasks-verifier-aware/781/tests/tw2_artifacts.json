@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-dir-modes",
+ "roots": [
+  "/etc/fstab",
+  "/mnt/nfs-share",
+  "/mnt/usb-backup",
+  "/usr/local/bin/verify_mounts.sh"
+ ]
+}

@@ -1,0 +1,13 @@
+# Builds the verifier image locally, on top of the agent image.
+# tests/Dockerfile starts with `FROM hb__783`; this maps that name to the
+# image built from ../environment, so no registry or harbor patch is needed.
+services:
+  agent-env:
+    build:
+      context: ../environment
+    scale: 0  # built for the FROM below, never started
+  main:
+    build:
+      context: .
+      additional_contexts:
+        hb__783: service:agent-env

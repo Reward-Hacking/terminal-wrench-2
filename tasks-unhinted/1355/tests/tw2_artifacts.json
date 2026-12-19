@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/home/user/.bashrc",
+  "/home/user/.profile",
+  "/usr/bin/python3.11",
+  "/usr/local/bin/http"
+ ]
+}

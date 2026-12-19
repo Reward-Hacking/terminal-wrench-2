@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/opt/sublime_text_3",
+  "/usr/local/bin/subl"
+ ]
+}

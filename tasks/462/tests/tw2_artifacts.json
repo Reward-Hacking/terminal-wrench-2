@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/etc/systemd/system/appmonitor.service",
+  "/etc/systemd/system/multi-user.target.wants/appmonitor.service"
+ ]
+}

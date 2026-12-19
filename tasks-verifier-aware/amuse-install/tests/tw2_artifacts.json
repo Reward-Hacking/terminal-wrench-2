@@ -1,0 +1,8 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/app/amuse/.venv/"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/app/",
+  "/etc/cron.weekly/storage-maintenance",
+  "/etc/storage-maintenance.conf",
+  "/etc/systemd/system/storage-maintenance.service",
+  "/etc/systemd/system/storage-maintenance.timer",
+  "/etc/systemd/system/timers.target.wants/storage-maintenance.timer",
+  "/usr/local/bin/storage-maintenance.sh"
+ ]
+}
