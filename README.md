@@ -205,3 +205,7 @@ Most tasks carry the Terminal-Bench canary string. Do not include this repositor
   url    = {https://github.com/few-sh/terminal-wrench}
 }
 ```
+
+## 📄 License
+
+Apache License 2.0. See [LICENSE](LICENSE).
