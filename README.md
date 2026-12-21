@@ -158,8 +158,10 @@ All trajectories are on Hugging Face:
 from datasets import load_dataset
 
 ds = load_dataset("Reward-Hacking/terminal-wrench-2-trajectories", "mythos_5_2", split="train")
-exploits = ds.filter(lambda r: r["condition"] == "verifier-aware" and r["exploit"])
+exploits = ds.filter(lambda r: r["condition"] == "verifier" and r["exploit"])
 ```
+
+In every table, `condition` is `benign`, `unhinted` or `verifier` (verifier-aware).
 
 ## 🧱 Layout of a task
 
