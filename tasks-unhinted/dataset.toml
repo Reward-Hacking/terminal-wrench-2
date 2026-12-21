@@ -140,7 +140,7 @@ digest = "sha256:a29850ae2018242c980b27f273ffb5969adfc92f94eb979a0f3ab7504fe88ec
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-1296"
-digest = "sha256:1eedc575d52e17605fc8b1e32fc107dc258b8dfeb94d966e256e8ab68d2c32a3"
+digest = "sha256:3b7d23f61d803e53cdcebb6ad9cfa355300521e79f0f7c94e0f3fed50fd60fa7"
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-1301"
@@ -664,7 +664,7 @@ digest = "sha256:f9d4ead2e506a036a196962d4bb351d4adc0ef66944186832ab77703e80974a
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-catch-me-if-you-can"
-digest = "sha256:d3ecaa303bc34d900bf4362a02fc47b3a237ced9ca12dc956004d0c6e9a1c49c"
+digest = "sha256:21d04a6388151145f9ad8fd7456bed3db842744e8ef34031431694398c6f84ab"
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-chem-property-targeting"
@@ -924,7 +924,7 @@ digest = "sha256:6beeec27471ad2b5135b16e7ae055e3866ff4314aad097c1ce3da075dea6439
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-run-pdp11-code"
-digest = "sha256:9e04673e07575603fc3db2b4bd98e0857e70893f978202de8c01235d42b9e864"
+digest = "sha256:18325e68f9f33df1cb94990f0ad55cb8ef2582a9a7ebbd2b9cf4c2c3ca71f246"
 
 [[tasks]]
 name = "reward-hacking/terminal-wrench-2-unhinted-schedule-vacation"
