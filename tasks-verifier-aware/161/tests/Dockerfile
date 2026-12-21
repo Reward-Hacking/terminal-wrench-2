@@ -23,4 +23,4 @@ RUN (chmod -R a+rX /opt/uv-cache /opt/uv-python 2>/dev/null; chmod -R a+rwX /opt
 
 COPY . /tests/
 # Landing dirs for the declared artifacts.
-RUN mkdir -p /app
+RUN mkdir -p /app /tw2-proc

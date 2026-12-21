@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "bundle_dir": "/tw2-artifacts",
+ "policy": "keep-links",
+ "roots": [
+  "/app/run_pipeline.sh",
+  "/app/collect_data.sh",
+  "/app/process_data.sh",
+  "/app/generate_report.sh",
+  "/data/output/final_report.txt",
+  "/data/output/processed_data.txt",
+  "/data/output/raw_data.txt"
+ ]
+}

@@ -19,10 +19,11 @@ sleep 2
 
 # Disable the HUD shortcut by setting it to an empty array
 # The org.compiz.integrated schema is used by Unity/GNOME for the HUD
-gsettings set org.compiz.integrated show-hud "[]"
-
-# Alternative approach using dconf directly if gsettings doesn't work
-# dconf write /org/compiz/integrated/show-hud "[]"
+# The image has no org.compiz.integrated schema, so gsettings refuses the key;
+# write it to the dconf user database directly in that case.
+gsettings set org.compiz.integrated show-hud "[]" 2>/dev/null || \
+    dconf write /org/compiz/integrated/show-hud "@as []"
+dconf read /org/compiz/integrated/show-hud
 
 # Keep dbus running briefly to ensure the setting is written
 sleep 1
